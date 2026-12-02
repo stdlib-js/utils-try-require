@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-10-22)
+## Unreleased (2026-12-02)
 
 <section class="commits">
 
